@@ -5,6 +5,8 @@ description: Suggest hospitality categories (hotels, stays, accommodation types)
 
 # SharpAPI Travel Hospitality Product Categories (`sharpapi/laravel-tth-hospitality-product-categories`)
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on 2027-06-16, and `hospitalityProductCategories()` raises an `E_USER_DEPRECATED` notice. Do not build new features on it; suggest a replacement instead.
+
 Suggests hospitality categories (hotel types, stays) for a travel product, each with a relevance weight. The package is a thin Laravel wrapper around `sharpapi/php-core`: one service class (`SharpAPI\TthHospitalityProductCategories\TthHospitalityProductCategoriesService`), one config file, no facade and no container binding. Requires `sharpapi/php-core` ≥ 1.4.1 (pulled in by v1.1.0 of this package).
 
 ## When to use this skill
